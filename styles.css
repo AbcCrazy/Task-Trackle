@@ -1,7 +1,6 @@
 .box {
     color: navy;
     background-color: #f4f4f4;
-    font-family: "Comic Sans MS";
     padding: 10px;
     margin: 10px;
     margin: auto;
@@ -20,7 +19,6 @@ h1 {
 button {
     border-radius: 50px;
     font-size: 15px;
-    font-family: "Comic Sans MS";
     color: navy;
     border-color: rgb(0, 0, 255);
     border-style: solid;
