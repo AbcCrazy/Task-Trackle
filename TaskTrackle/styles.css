@@ -95,3 +95,8 @@ input {
     border-color: navy;
     border-style: solid;
 }
+
+.warning {
+    color: red;
+    font-weight: bold;
+}
