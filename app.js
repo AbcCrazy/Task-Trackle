@@ -6,6 +6,10 @@ const clearTasksButton = document.getElementById("clearTasksButton");
 
 newTaskButton.addEventListener("click", function() {
     const content = newTaskNameField.value
+    if (content.trim() === "") {
+        alert("Field cannot be left empty")
+        return
+    }
     newTask(content);
     newTaskNameField.value = ""
     appendToTasks(content);
@@ -13,10 +17,6 @@ newTaskButton.addEventListener("click", function() {
 });
 
 function newTask(name) {
-    if (name.trim() === "") {
-        alert("Field cannot be left empty")
-        return
-    }
 const clone = templateTask.content.cloneNode(true);
 clone.querySelector(".taskTitle").textContent = name;
 taskArea.appendChild(clone);
