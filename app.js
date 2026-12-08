@@ -13,6 +13,10 @@ newTaskButton.addEventListener("click", function() {
 });
 
 function newTask(name) {
+    if (name.trim() === "") {
+        alert("Field cannot be left empty")
+        return
+    }
 const clone = templateTask.content.cloneNode(true);
 clone.querySelector(".taskTitle").textContent = name;
 taskArea.appendChild(clone);
@@ -29,7 +33,7 @@ function appendToTasks(newTask) {
 
 const loadedTasks = localStorage.getItem("tasks");
 
-for (const task of JSON.parse(loadedTasks)) {
+for (const task of JSON.parse(loadedTasks) || []) {
     newTask(task)
 }
 
