@@ -73,11 +73,7 @@ body {
 }
 
 .roundedCheckbox {
-    appearance: none;
-    border: 3px solid white;
     width: 15px;
-    height: 15px;
-    border-radius: 20px;
 }
 
 .roundedCheckbox:hover {
@@ -85,9 +81,7 @@ body {
 }
 
 .roundedCheckbox:checked {
-    border: 3px solid rgb(47, 255, 0);
-    width: 15px;
-    height: 15px;
+    accent-color: red;
 }
 
 input {
