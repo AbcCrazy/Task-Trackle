@@ -6,7 +6,7 @@
     margin: auto;
     border-radius: 20px;
     /* display: flex; */
-    width: max(500px, 25vw);
+    width: clamp(250px, 50%, 500px);
     align-items: center;
     text-align: center;
     margin-bottom: 25px;
