@@ -1,0 +1,97 @@
+.box {
+    color: navy;
+    background-color: #f4f4f4;
+    font-family: "Comic Sans MS";
+    padding: 10px;
+    margin: 10px;
+    margin: auto;
+    border-radius: 20px;
+    /* display: flex; */
+    width: max(500px, 25vw);
+    align-items: center;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    border-bottom: 2px solid red;
+}
+
+button {
+    border-radius: 50px;
+    font-size: 15px;
+    font-family: "Comic Sans MS";
+    color: navy;
+    border-color: rgb(0, 0, 255);
+    border-style: solid;
+}
+
+button:hover {
+    color: rgb(0, 0, 150);
+    border-color: rgb(0, 0, 150);
+    cursor: pointer;
+}
+
+button:active {
+    color: rgb(1, 1, 50);
+    border-color: navy;
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+    border-spacing: 20px;
+}
+
+.navbar {
+    display: flex;
+    padding: 10px;
+    position: fixed;
+    color: navy;
+    border-color: rgb(0, 0, 255);
+    background-color: #f4f4f4;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    gap: 10px;
+}
+body {
+    margin-top: 125px;
+}
+
+.task {
+    margin-top: 20px;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: wheat;
+    border-radius: 10px;
+}
+
+.roundedCheckbox {
+    appearance: none;
+    border: 3px solid white;
+    width: 15px;
+    height: 15px;
+    border-radius: 20px;
+}
+
+.roundedCheckbox:hover {
+    cursor: pointer;
+}
+
+.roundedCheckbox:checked {
+    border: 3px solid rgb(47, 255, 0);
+    width: 15px;
+    height: 15px;
+}
+
+input {
+    border-radius: 50px;
+    border-color: navy;
+    border-style: solid;
+}

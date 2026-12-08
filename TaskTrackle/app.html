@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Trackle - Tasks</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="media/favicon.png">
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html">
+            <button>Home</button>
+        </a>
+    </div>
+    <div class="box">
+        <h1>Task Trackle</h1>
+    </div>
+    <div class="box" id="taskArea">
+        <button id="clearTasksButton">Clear Tasks</button>
+        <button id="newTaskButton">New Task</button>
+        <input id=newTaskNameField>
+        <template id="taskTemplate">
+            <div class="task" id="task">
+                <h4 class="taskTitle">this is a test</h4>
+                <input type="checkbox" class="roundedCheckbox">
+            </div>
+        </template>
+    </div>
+</body>
+</html>
