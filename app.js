@@ -47,8 +47,14 @@ clearTasksButton.addEventListener("click", function() {
 });
 
 taskArea.addEventListener("click", function(event) {
-    const deleteButton = event.target.closest(".deleteTaskButton");
+    const deleteButton = event.target.closest(".deleteTaskButton")
     if (deleteButton) {
-        deleteButton.closest(".task").remove();
+        const taskContainer = deleteButton.closest(".task");
+        const removedTask = taskContainer.querySelector(".taskTitle").textContent;
+
+        const tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+        const newTasks = tasks.filter(item => item !== removedTask);
+        localStorage.setItem("tasks", JSON.stringify(newTasks));
+        taskContainer.remove();
     };
 });
