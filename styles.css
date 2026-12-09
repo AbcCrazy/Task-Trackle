@@ -10,6 +10,10 @@
     align-items: center;
     text-align: center;
     margin-bottom: 25px;
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
 }
 
 h1 {
