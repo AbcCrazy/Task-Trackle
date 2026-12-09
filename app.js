@@ -39,9 +39,16 @@ for (const task of JSON.parse(loadedTasks) || []) {
 
 clearTasksButton.addEventListener("click", function() {
     localStorage.setItem("tasks", "[]");
-    const taskElements = taskArea.querySelectorAll('[id=task]')
+    const taskElements = taskArea.querySelectorAll('.task')
     console.log(taskElements)
     for (const taskElement of taskElements) {
         taskElement.remove()
+    };
+});
+
+taskArea.addEventListener("click", function(event) {
+    const deleteButton = event.target.closest(".deleteTaskButton");
+    if (deleteButton) {
+        deleteButton.closest(".task").remove();
     };
 });
